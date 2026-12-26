@@ -1,0 +1,9 @@
+Package: com.tune.wechatcallmute
+Name: 微信通话静音
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: 微信语音/视频通话时静音对方铃声；无设置界面，安装即生效。
+Maintainer: Tune
+Author: Tune
+Section: Tweaks
+Depends: mobilesubstrate
